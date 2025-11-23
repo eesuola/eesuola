@@ -10,7 +10,7 @@ I’m passionate about designing APIs, authentication systems, database architec
 -  Backend Developer experienced in **REST APIs, authentication, payments, and backend architecture**  
 -  Integrated **Web2 (Flutterwave)** and **Web3 crypto payments**  
 -  Built real-world systems like **receipt apps, school management platforms**, and **community-driven applications**  
--  Comfortable with **Docker, Prisma, Mongoose, Git, Hetzner, Railway, Render**  
+-  Comfortable with **Docker, Prisma, Mongoose, Git, Hetzner, Railway, Render, Hostinger**  
 -  I love working on **scalability, security, clean code, and performance optimization**  
 -  Currently exploring **TypeScript & microservices**
 
@@ -59,7 +59,7 @@ A Web3-based event ticketing platform enabling users to buy, resell, and transfe
 ---
 
 ##  **Fashion Swap & Donation App**  
-**Node.js • Express • MongoDB • JWT • Cloudinary**
+**Node.js • Express • PostgreSQL • JWT • Cloudinary**
 
 A community platform where users can **swap, sell, or donate** fashion items.
 
@@ -74,7 +74,7 @@ A community platform where users can **swap, sell, or donate** fashion items.
 ---
 
 ##  **Fintech App (Flutterwave Integration)**  
-**Node.js • Express • PostgreSQL • Prisma • JWT**
+**Node.js • Express • PostgreSQL • FlutterWave API • JWT**
 
 A prototype fintech backend handling payments, transactions, and secure user wallets.
 
@@ -89,7 +89,7 @@ A prototype fintech backend handling payments, transactions, and secure user wal
 
 
 ##  **Receipt & Sales Record App**  
-**Node.js • Express • PostgreSQL • Prisma • Puppeteer**
+**Node.js • Express • MongoDB • JWT • Puppeteer**
 
 A digital receipt generator and sales management backend.
 
