@@ -42,7 +42,7 @@ I’m passionate about designing APIs, authentication systems, database architec
 #  Work Experience
 
 ##  **Megaexe Global Ltd**  
-**Backend Developer (Contract / Remote  ) 2025-present**
+**Backend Developer (Contract / Remote, Part-Time  ) 2025-2026**
 
 - Built rest APIs for internal and External service consumption.
 - Managed AI functionality using OpenAI for content generation and recommendations 
@@ -52,7 +52,7 @@ I’m passionate about designing APIs, authentication systems, database architec
 - Architected and deployed a microservices-based backend (8 services) to AWS, leveraging Docker for containerization, RabbitMQ for message brokering, Kafka for event streaming, MongoDB for data persistence, and Redis for caching
 ---
 ##  **Siciliamia **  
-**Backend Developer (Contract / Remote  ) 2025-2026**
+**Backend Developer (Contract / Remote, Full time  ) 2025-2026**
 
 - Built rest APIs for internal and External service consumption.
 - Collaborate with frontend Team on API contract and data structures, ensuring smooth integration and
